@@ -1,0 +1,8 @@
+[
+ {"id":1,"title":"Mess Food Management (MFM)","category":"Android","description":"Hostel mess management app with login, role-based admin panel, weekly menu, attendance and feedback.","tech":["Android Studio","Jetpack Compose","Kotlin"],"featured":true,"link":"#"},
+ {"id":2,"title":"Alert System","category":"Python","description":"A Python-based alert system project designed for monitoring and notification workflows.","tech":["Python","Backend"],"featured":true,"link":"#"},
+ {"id":3,"title":"Personal Portfolio","category":"Web","description":"Responsive developer portfolio showcasing projects, skills, achievements and contact information.","tech":["React","JavaScript","CSS"],"featured":true,"link":"#"},
+ {"id":4,"title":"IoT Air Quality Index Dashboard","category":"IoT","description":"Dashboard concept for monitoring air quality and presenting AQI data clearly.","tech":["IoT","Dashboard","Web"],"featured":false,"link":"#"},
+ {"id":5,"title":"Placement Preparation Portal","category":"Full Stack","description":"Placement-focused portal idea with preparation resources, backend APIs and frontend dashboard.","tech":["Node.js","React","MongoDB"],"featured":false,"link":"#"},
+ {"id":6,"title":"Smart Parcel Locker","category":"IoT","description":"Smart parcel locker concept combining software and hardware for secure hostel/campus deliveries.","tech":["IoT","Software","Hardware"],"featured":false,"link":"#"}
+]
